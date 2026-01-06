@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriFarm - Home</title>
+
+    <!-- Google Fonts & Bootstrap -->
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-light fixed-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold text-success" href="home.html">AgriFarm</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarContent">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                <li class="nav-item"><a class="nav-link active" href="home.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="farming.html">Farming Guides</a></li>
+                <li class="nav-item"><a class="nav-link" href="crop.html">Crop Details</a></li>
+                <li class="nav-item"><a class="nav-link" href="pest.html">Pest Control</a></li>
+            </ul>
+            <a href="contact.html" class="btn btn-success ms-lg-3">Contact</a>
+        </div>
+    </div>
+</nav>
+
+<!-- SLIDER / CAROUSEL -->
+<section class="mt-5 pt-4">
+    <div id="agroSlider" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#agroSlider" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#agroSlider" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#agroSlider" data-bs-slide-to="2"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="image/women-9152739_1280.jpg" class="d-block w-100" alt="Farming">
+                <div class="carousel-caption">
+                    <h2>Farming Guides</h2>
+                    <p>Modern and traditional farming techniques to increase yield.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="image/home-banner.jpg" class="d-block w-100" alt="Crops">
+                <div class="carousel-caption">
+                    <h2>Crop Details</h2>
+                    <p>Complete information about seasonal and commercial crops.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="image/pest cntrl.jpg" class="d-block w-100" alt="Pest Control">
+                <div class="carousel-caption">
+                    <h2>Pest Control</h2>
+                    <p>Effective pest control solutions for healthy farming.</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#agroSlider" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#agroSlider" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+</section>
+
+<!-- FEATURED / HIGHLIGHTS SECTION -->
+<section class="py-5">
+    <div class="container">
+        <h2 class="fw-bold text-center mb-5">Featured</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="image/about-us.jpg" class="card-img-top" alt="Feature 1">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Farming Guides</h5>
+                        <p class="card-text">Learn modern techniques to increase crop yield efficiently.</p>
+                        <a href="farming.html" class="btn btn-success">Read More</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="image/crop.jpg" class="card-img-top" alt="Feature 1">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Crop Details</h5>
+                        <p class="card-text">Explore organic farming methods for healthy and safe crops.</p>
+                        <a href="crop.html" class="btn btn-success">Read More</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="image/poplar-leaf-beetle-8935511_640.jpg" class="card-img-top" alt="Feature 3">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Pest Control</h5>
+                        <p class="card-text">Implement smart irrigation systems for optimal water usage.</p>
+                        <a href="pest.html" class="btn btn-success">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- STRATEGIES SECTION -->
+
+<section class="detail-section py-5 bg-light">
+    <div class="container">
+        <h2 class="fw-bold text-center mb-5">Strategies</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="guide-card text-center h-100">
+                    <img src="image/farming-guide.jpg" alt="Farming Guides" class="img-fluid mb-3">
+                    <h4>Farming Guides</h4>
+                    <p>Step-by-step guidance for soil preparation, irrigation, fertilizers, harvesting, and modern smart farming techniques.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="guide-card text-center h-100">
+                    <img src="image/crop.jpg" alt="Crop Details" class="img-fluid mb-3">
+                    <h4>Crop Details</h4>
+                    <p>Detailed information about different crops, their growing conditions, nutrient needs, climate requirements, and cultivation methods.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="guide-card text-center h-100">
+                    <img src="image/pest cntrl.jpg" alt="Pest Control" class="img-fluid mb-3">
+                    <h4>Pest Control</h4>
+                    <p>Practical solutions for identifying pests, diseases, and insects, along with organic and scientific methods to protect crops effectively.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- farming guide  -->
+<section class="detail-section py-5">
+    <div class="container">
+      <h1 class="text-center mb-5">Farming Guides</h1>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="guide-card p-4 shadow-sm rounded">
+            <h3>Farming Practice</h3>
+            <h4>Soil Preparation</h4>
+            <p>Learn how to analyze and prepare soil for optimal crop growth using modern and traditional methods.</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="guide-card p-4 shadow-sm rounded">
+            <h3>Techniques</h3>
+            <h4>Irrigation Techniques</h4>
+            <p>Comprehensive guides for efficient water management including drip, sprinkler, and flood irrigation.</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="guide-card p-4 shadow-sm rounded">
+            <h3>Methodologies</h3>
+            <h4>Fertilizer & Nutrition</h4>
+            <p>Step-by-step instructions for applying organic and chemical fertilizers for maximum yield.</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="guide-card p-4 shadow-sm rounded">
+            <h3>Crop Types</h3>
+            <h4>Harvesting & Post-Harvest</h4>
+            <p>Learn best practices for harvesting, storage, and post-harvest handling of crops.</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="guide-card p-4 shadow-sm rounded">
+            <h3>Seasons</h3>
+            <h4>Fertilizer & Nutrition</h4>
+            <p>Step-by-step instructions for applying organic and chemical fertilizers for maximum yield.</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="guide-card p-4 shadow-sm rounded">
+            <h3>Farming Methods</h3>
+            <h4>Harvesting & Post-Harvest</h4>
+            <p>Learn best practices for harvesting, storage, and post-harvest handling of crops.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- crop details  -->
+
+  <!-- Crop Details Section -->
+  <section class="detail-section py-5 bg-light">
+    <div class="container">
+      <h1 class="text-center mb-5">Crop Details</h1>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="guide-card p-4 shadow-sm rounded">
+            <h4>Varieties</h4>
+            <p>Detailed profiles for wheat, rice, maize including soil, climate, and yield optimization techniques.</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="guide-card p-4 shadow-sm rounded">
+            <h4>Cultivation Methods</h4>
+            <p>Information on growing, fertilization, and harvesting seasonal and commercial vegetables.</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="guide-card p-4 shadow-sm rounded">
+            <h4>Soil Requirements</h4>
+            <p>Step-by-step guidance for fruit orchard setup, soil care, irrigation, and pest control.</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="guide-card p-4 shadow-sm rounded">
+            <h4>Harvesting Techniques</h4>
+            <p>Comprehensive cultivation guides for cash crops like cotton, sugarcane, and oilseeds.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <section class="detail-section py-5 bg-light">
+        <div class="container">
+            
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="guide-card text-center h-100">
+                        <img src="image/mango-1534061_640.jpg" alt="Pest Identification" class="img-fluid mb-3">
+                        <h4>Fruits</h4>
+                        <p>Learn how to identify harmful pests early to prevent crop damage effectively and efficiently.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="guide-card text-center h-100">
+                        <img src="image/vegetables-752153_640.jpg" alt="Organic Remedies" class="img-fluid mb-3">
+                        <h4>Vegetables</h4>
+                        <p>Use safe and natural solutions to control pests without harming the environment or your
+                            crops.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="guide-card text-center h-100">
+                        <img src="image/farmer-2260636_640.jpg" alt="Early Detection" class="img-fluid mb-3">
+                        <h4>Cash Crops</h4>
+                        <p>Tips and tools to detect pest infestations early, allowing for timely and effective
+                            interventions.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+  
+
+   <!-- pest control  -->
+    <section class="detail-section py-5 bg-light">
+        <div class="container">
+            <h1 class="mb-5 text-center">Pest Control</h1>
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="guide-card text-center h-100">
+                        <img src="image/poplar-leaf-beetle-8935511_640.jpg" alt="Pest Identification" class="img-fluid mb-3">
+                        <h4 class="text-danger">Pest Identification</h4>
+                        <p>Learn how to identify harmful pests early to prevent crop damage effectively and efficiently.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="guide-card text-center h-100">
+                        <img src="image/insect-control-6739060_1280.png" alt="Organic Remedies" class="img-fluid mb-3">
+                        <h4 class="text-danger">Organic Remedies</h4>
+                        <p>Use safe and natural solutions to control pests without harming the environment or your
+                            crops.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="guide-card text-center h-100">
+                        <img src="image/insects-9669707_640.jpg" alt="Early Detection" class="img-fluid mb-3">
+                        <h4 class="text-danger">Early Detection</h4>
+                        <p>Tips and tools to detect pest infestations early, allowing for timely and effective
+                            interventions.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+     <section class="detail-section py-5 bg-light">
+    <div class="container">
+      <h1 class="fw-bold mb-5">Tips for Monitoring</h1>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="guide-card p-4 shadow-sm rounded">
+            <h4>Viological Controls</h4>
+            <p>Detailed profiles for wheat, rice, maize including soil, climate, and yield optimization techniques.</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="guide-card p-4 shadow-sm rounded">
+            <h4>Efective Treatment</h4>
+            <p>Information on growing, fertilization, and harvesting seasonal and commercial vegetables.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    </section>
+<!-- FOOTER -->
+<footer class="bg-dark text-light">
+    <div class="container">
+        <hr class="bg-light">
+        <div class="text-center pb-1">
+            <p class="mb-0">&copy; 2025 AgriFarm. All rights reserved.</p>
+        
+            <p id="current-datetime" class="text-light"></p>
+        </div>
+
+    </div>
+</section>
+
+<script>
+function updateDateTime() {
+    const now = new Date();
+    const dateTimeString = now.toLocaleString(); 
+    document.getElementById("current-datetime").innerText = dateTimeString;
+}
+
+
+updateDateTime();
+setInterval(updateDateTime, 1000);
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+
+ 
+

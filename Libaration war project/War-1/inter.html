@@ -1,0 +1,261 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liberation War - Interview</title>
+
+
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+ 
+    <nav class="navbar navbar-expand-lg navbar-dark bg-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-dark" href="home.html">Liberation War</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+                <span class="navbar-toggler-icon bg-dark"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="doc.html">Documents</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="inter.html"> Interviews</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                </ul>
+                <a href="contact.html" class="btn btn-dark ms-lg-3">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+   
+    <section class="hero hero-inter">
+        <div class="container">
+            <div class="container hero-content text-center">
+                <h1 class="display-4 fw-bold">Liberation War Interview</h1>
+                <p class="lead">The Ministry of Liberation War Affairs has been actively involved in various initiatives
+                    to honor the memory of the 1971 Bangladesh Liberation War.</p>
+            </div>
+        </div>
+    </section>
+
+
+   
+    <section id="interviews" class="py-5 bg-light">
+        <div class="container">
+        
+            <h2 class="text-center mb-4">Voices of the Liberation War</h2>
+            <p class="text-center mb-5">Listen to the stories of those who played pivotal roles or were affected by the
+                Liberation War.</p>
+
+            <div class="row g-4" id="interview-cards">
+                
+                <div class="col-md-4 interview-card">
+                    <div class="card h-100">
+                        <img src="image/interview.jpg" class="card-img-top" alt="Interviewee Photo">
+                        <div class="card-body">
+                            <h5 class="card-title">Mr. A. Rahman</h5>
+                            <p class="card-text">Freedom fighter and strategist. Shares his experience in guerrilla
+                                warfare and liberation efforts.</p>
+                        </div>
+                        <div class="card-footer d-flex justify-content-between">
+                            <button class="btn btn-dark btn-sm" data-bs-toggle="modal" data-bs-target="#interviewModal"
+                                data-name="Mr. A. Rahman"
+                                data-bio="Freedom fighter and strategist. Detailed testimony on guerrilla warfare and liberation efforts."
+                                data-media="audio/interview1.mp3">Listen</button>
+                            <button class="btn btn-secondary btn-sm" data-bs-toggle="modal"
+                                data-bs-target="#interviewModal" data-name="Mr. A. Rahman"
+                                data-bio="Freedom fighter and strategist. Detailed testimony on guerrilla warfare and liberation efforts."
+                                data-media="video/interview1.mp4">Watch</button>
+                        </div>
+                    </div>
+                </div>
+
+              
+                <div class="col-md-4 interview-card">
+                    <div class="card h-100">
+                        <img src="image/interview.jpg" class="card-img-top" alt="Interviewee Photo">
+                        <div class="card-body">
+                            <h5 class="card-title">Ms. S. Karim</h5>
+                            <p class="card-text">Journalist who documented the Liberation War. Shares her eyewitness
+                                experiences and reports.</p>
+                        </div>
+                        <div class="card-footer d-flex justify-content-between">
+                            <button class="btn btn-dark btn-sm" data-bs-toggle="modal" data-bs-target="#interviewModal"
+                                data-name="Ms. S. Karim"
+                                data-bio="Journalist who documented the Liberation War. Eyewitness reports and experiences."
+                                data-media="audio/interview2.mp3">Listen</button>
+                            <button class="btn btn-secondary btn-sm" data-bs-toggle="modal"
+                                data-bs-target="#interviewModal" data-name="Ms. S. Karim"
+                                data-bio="Journalist who documented the Liberation War. Eyewitness reports and experiences."
+                                data-media="video/interview2.mp4">Watch</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 interview-card">
+                    <div class="card h-100">
+                        <img src="image/interview.jpg" class="card-img-top" alt="Interviewee Photo">
+                        <div class="card-body">
+                            <h5 class="card-title">Mr. R. Hossain</h5>
+                            <p class="card-text">Civilian survivor sharing his family's experiences during the
+                                Liberation War.</p>
+                        </div>
+                        <div class="card-footer d-flex justify-content-between">
+                            <button class="btn btn-dark btn-sm" data-bs-toggle="modal" data-bs-target="#interviewModal"
+                                data-name="Mr. R. Hossain"
+                                data-bio="Civilian survivor sharing his family's experiences during the Liberation War."
+                                data-media="audio/interview3.mp3">Listen</button>
+                            <button class="btn btn-secondary btn-sm" data-bs-toggle="modal"
+                                data-bs-target="#interviewModal" data-name="Mr. R. Hossain"
+                                data-bio="Civilian survivor sharing his family's experiences during the Liberation War."
+                                data-media="video/interview3.mp4">Watch</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    
+
+   
+   <section>
+     <div class="modal fade" id="interviewModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalName">Interviewee Name</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p id="modalBio"></p>
+                    <audio id="modalAudio" controls class="w-100 mt-3" style="display:none;"></audio>
+                    <video id="modalVideo" controls class="w-100 mt-3" style="display:none;"></video>
+                </div>
+            </div>
+        </div>
+    </div>
+   </section>
+  
+ <section class="detail-section py-5">
+        <div class="container">
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="guide-card text-center h-80">
+                        <iframe width="100%" height="315" src="https://www.youtube.com/embed/0k0Uc9uAJwk?si=wQw36TGiVxKa7KKu" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        <h4>INTERVIEWS</h4>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Aperiam quae quisquam eius rem ratione molestias alias reprehenderit maiores. Error, maxime.</p>
+                        <a href="inter.html" class="btn btn-dark">Read More</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="guide-card text-center h-80">
+                        <iframe width="100%" height="315" src="https://www.youtube.com/embed/0k0Uc9uAJwk?si=wQw36TGiVxKa7KKu" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        <h4>INTERVIEWS</h4>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Aperiam quae quisquam eius rem ratione molestias alias reprehenderit maiores. Error, maxime.</p>
+                        <a href="inter.html" class="btn btn-dark">Read More</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="guide-card text-center h-80">
+                        <iframe width="100%" height="315" src="https://www.youtube.com/embed/0k0Uc9uAJwk?si=wQw36TGiVxKa7KKu" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        <h4>INTERVIEWS</h4>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Aperiam quae quisquam eius rem ratione molestias alias reprehenderit maiores. Error, maxime.</p>
+                        <a href="inter.html" class="btn btn-dark">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+   
+    <script>
+        const interviewModal = document.getElementById('interviewModal');
+        interviewModal.addEventListener('show.bs.modal', event => {
+            const button = event.relatedTarget;
+            const name = button.getAttribute('data-name');
+            const bio = button.getAttribute('data-bio');
+            const media = button.getAttribute('data-media');
+
+            document.getElementById('modalName').textContent = name;
+            document.getElementById('modalBio').textContent = bio;
+
+            const audio = document.getElementById('modalAudio');
+            const video = document.getElementById('modalVideo');
+
+            if (media.endsWith('.mp3')) {
+                audio.src = media;
+                audio.style.display = 'block';
+                video.style.display = 'none';
+                video.pause();
+            } else if (media.endsWith('.mp4')) {
+                video.src = media;
+                video.style.display = 'block';
+                audio.style.display = 'none';
+                audio.pause();
+            }
+        });
+    </script>
+
+
+
+
+
+
+
+
+
+ 
+    <footer class="footer-section text-dark pt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h4 class="fw-bold text-dark">Liberation War</h4>
+                    <p>Providing sustainable agriculture solutions to help farmers grow healthy crops and protect the
+                        environment.</p>
+                </div>
+                <div class="col-md-2 mb-4">
+                    <h5 class="fw-bold">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="home.html" class="footer-link">Home</a></li>
+                        <li><a href="doc.html" class="footer-link"> Documents</a></li>
+                        <li><a href="inter.html" class="footer-link"> Interviews </a></li>
+                        <li><a href="gallery.html" class="footer-link"> Gallery</a></li>
+                        <li><a href="contact.html" class="footer-link"> Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h5 class="fw-bold">Newsletter</h5>
+                    <p>Subscribe to get the latest tips and updates.</p>
+                    <form class="d-flex">
+                        <input type="email" class="form-control me-2" placeholder="Email">
+                        <button type="submit" class="btn btn-dark">Subscribe</button>
+                    </form>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h5 class="fw-bold">Follow Us</h5>
+                    <div class="d-flex gap-2">
+                        <a href="#" class="btn btn-dark btn-sm rounded-circle"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="btn btn-dark btn-sm rounded-circle"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="btn btn-dark btn-sm rounded-circle"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="btn btn-dark btn-sm rounded-circle"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="bg-light">
+            <div class="text-center pb-3">
+                <p class="mb-0">&copy; 2025 Liberation War . All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

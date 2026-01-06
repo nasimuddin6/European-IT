@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriFarm - Pest Control</title>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-success" href="home.html">AgriFarm</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="farming.html">Farming Guides</a></li>
+                    <li class="nav-item"><a class="nav-link" href="crop.html">Crop Details</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="pest.html">Pest Control</a></li>
+
+                </ul>
+                <a href="contact.html" class="btn btn-success ms-lg-3">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero-pest">
+        <div class="container hero-content text-center">
+            <h1 class="display-4 fw-bold">Pest Control Strategies</h1>
+            <p class="lead">Protect your crops with effective, safe, and sustainable pest management methods.</p>
+        </div>
+    </section>
+
+    <!-- STRATEGIES / CONTENT SECTION -->
+    <section class="detail-section py-5 bg-light">
+        <div class="container">
+            <h1 class="fw-bold text-center">Pest Control Strategies</h1>
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="guide-card text-center h-100">
+                        <img src="image/insects-9669707_640.jpg" alt="Pest Identification" class="img-fluid mb-3">
+                        <h4 class="text-danger">Pest Identification</h4>
+                        <p>Learn how to identify harmful pests early to prevent crop damage effectively and efficiently.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="guide-card text-center h-100">
+                        <img src="image/insect-control-6739060_1280.png" alt="Organic Remedies" class="img-fluid mb-3">
+                        <h4 class="text-danger">Organic Remedies</h4>
+                        <p>Use safe and natural solutions to control pests without harming the environment or your
+                            crops.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="guide-card text-center h-100">
+                        <img src="image/insects-9669707_640.jpg" alt="Early Detection" class="img-fluid mb-3">
+                        <h4 class="text-danger">Early Detection</h4>
+                        <p>Tips and tools to detect pest infestations early, allowing for timely and effective
+                            interventions.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="detail-section py-5 bg-light">
+    <div class="container">
+      <h1 class="fw-bold mb-5">Tips for Monitoring</h1>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="guide-card p-4 shadow-sm rounded">
+            <h4>Viological Controls</h4>
+            <p>Detailed profiles for wheat, rice, maize including soil, climate, and yield optimization techniques.</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="guide-card p-4 shadow-sm rounded">
+            <h4>Efective Treatment</h4>
+            <p>Information on growing, fertilization, and harvesting seasonal and commercial vegetables.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    </section>
+
+    <!-- FOOTER -->
+<footer class="bg-dark text-light">
+    <div class="container">
+        <hr class="bg-light">
+        <div class="text-center pb-1">
+            <p class="mb-0">&copy; 2025 AgriFarm. All rights reserved.</p>
+        
+            <p id="current-datetime" class="text-light"></p>
+        </div>
+
+    </div>
+</section>
+
+<script>
+function updateDateTime() {
+    const now = new Date();
+    const dateTimeString = now.toLocaleString(); 
+    document.getElementById("current-datetime").innerText = dateTimeString;
+}
+
+
+updateDateTime();
+setInterval(updateDateTime, 1000);
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

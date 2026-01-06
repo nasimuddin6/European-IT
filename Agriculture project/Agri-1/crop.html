@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crop Details - AgriFarm</title>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-success" href="home.html">AgriFarm</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="farming.html">Farming Guides</a></li>
+          <li class="nav-item"><a class="nav-link active" href="crop.html">Crop Details</a></li>
+          <li class="nav-item"><a class="nav-link" href="pest.html">Pest Control</a></li>
+
+        </ul>
+        <a href="contact.html" class="btn btn-success ms-lg-3">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero hero-crop">
+    <div class="container hero-content text-center">
+      <h1 class="display-4 fw-bold">Crop Details</h1>
+      <p class="lead">Comprehensive information on crop varieties, cultivation, and harvesting techniques.</p>
+    </div>
+  </section>
+
+  <!-- Crop Details Section -->
+  <section class="detail-section py-5 bg-light">
+    <div class="container">
+      <h1 class="text-center mb-5">Crop Details</h1>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="guide-card p-4 shadow-sm rounded">
+            <h4>Varieties</h4>
+            <p>Detailed profiles for wheat, rice, maize including soil, climate, and yield optimization techniques.</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="guide-card p-4 shadow-sm rounded">
+            <h4>Cultivation Methods</h4>
+            <p>Information on growing, fertilization, and harvesting seasonal and commercial vegetables.</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="guide-card p-4 shadow-sm rounded">
+            <h4>Soil Requirements</h4>
+            <p>Step-by-step guidance for fruit orchard setup, soil care, irrigation, and pest control.</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="guide-card p-4 shadow-sm rounded">
+            <h4>Harvesting Techniques</h4>
+            <p>Comprehensive cultivation guides for cash crops like cotton, sugarcane, and oilseeds.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <section class="detail-section py-5 bg-light">
+        <div class="container">
+            
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="guide-card text-center h-100">
+                        <img src="image/mango-1534061_640.jpg" alt="Pest Identification" class="img-fluid mb-3">
+                        <h4>Fruits</h4>
+                        <p>Learn how to identify harmful pests early to prevent crop damage effectively and efficiently.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="guide-card text-center h-100">
+                        <img src="image/vegetables-752153_640.jpg" alt="Organic Remedies" class="img-fluid mb-3">
+                        <h4>Vegetables</h4>
+                        <p>Use safe and natural solutions to control pests without harming the environment or your
+                            crops.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="guide-card text-center h-100">
+                        <img src="image/farmer-2260636_640.jpg" alt="Early Detection" class="img-fluid mb-3">
+                        <h4>Cash Crops</h4>
+                        <p>Tips and tools to detect pest infestations early, allowing for timely and effective
+                            interventions.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+  <!-- FOOTER -->
+<footer class="bg-dark text-light">
+    <div class="container">
+        <hr class="bg-light">
+        <div class="text-center pb-1">
+            <p class="mb-0">&copy; 2025 AgriFarm. All rights reserved.</p>
+        
+            <p id="current-datetime" class="text-light"></p>
+        </div>
+
+    </div>
+</section>
+
+<script>
+function updateDateTime() {
+    const now = new Date();
+    const dateTimeString = now.toLocaleString(); 
+    document.getElementById("current-datetime").innerText = dateTimeString;
+}
+
+
+updateDateTime();
+setInterval(updateDateTime, 1000);
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

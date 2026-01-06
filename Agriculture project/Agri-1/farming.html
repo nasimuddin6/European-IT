@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Farming Guides - AgriFarm</title>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-success" href="home.html">AgriFarm</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="farming.html">Farming Guides</a></li>
+          <li class="nav-item"><a class="nav-link" href="crop.html">Crop Details</a></li>
+          <li class="nav-item"><a class="nav-link" href="pest.html">Pest Control</a></li>
+
+        </ul>
+        <a href="#" class="btn btn-success ms-lg-3">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero hero-farming">
+    <div class="container hero-content text-center">
+      <h1 class="display-4 fw-bold">Farming Guides</h1>
+      <p class="lead">Step-by-step tutorials, tips, and best practices for effective farming.</p>
+    </div>
+  </section>
+
+  <!-- farming guide  -->
+<section class="detail-section py-5">
+    <div class="container">
+      <h1 class="text-center mb-5">Farming Guides</h1>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="guide-card p-4 shadow-sm rounded">
+            <h3>Farming Practice</h3>
+            <h4>Soil Preparation</h4>
+            <p>Learn how to analyze and prepare soil for optimal crop growth using modern and traditional methods.</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="guide-card p-4 shadow-sm rounded">
+            <h3>Techniques</h3>
+            <h4>Irrigation Techniques</h4>
+            <p>Comprehensive guides for efficient water management including drip, sprinkler, and flood irrigation.</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="guide-card p-4 shadow-sm rounded">
+            <h3>Methodologies</h3>
+            <h4>Fertilizer & Nutrition</h4>
+            <p>Step-by-step instructions for applying organic and chemical fertilizers for maximum yield.</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="guide-card p-4 shadow-sm rounded">
+            <h3>Crop Types</h3>
+            <h4>Harvesting & Post-Harvest</h4>
+            <p>Learn best practices for harvesting, storage, and post-harvest handling of crops.</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="guide-card p-4 shadow-sm rounded">
+            <h3>Seasons</h3>
+            <h4>Fertilizer & Nutrition</h4>
+            <p>Step-by-step instructions for applying organic and chemical fertilizers for maximum yield.</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="guide-card p-4 shadow-sm rounded">
+            <h3>Farming Methods</h3>
+            <h4>Harvesting & Post-Harvest</h4>
+            <p>Learn best practices for harvesting, storage, and post-harvest handling of crops.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+<footer class="bg-dark text-light">
+    <div class="container">
+        <hr class="bg-light">
+        <div class="text-center pb-1">
+            <p class="mb-0">&copy; 2025 AgriFarm. All rights reserved.</p>
+        
+            <p id="current-datetime" class="text-light"></p>
+        </div>
+
+    </div>
+</section>
+
+<script>
+function updateDateTime() {
+    const now = new Date();
+    const dateTimeString = now.toLocaleString(); 
+    document.getElementById("current-datetime").innerText = dateTimeString;
+}
+
+
+updateDateTime();
+setInterval(updateDateTime, 1000);
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
